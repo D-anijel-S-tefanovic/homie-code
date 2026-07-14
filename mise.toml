@@ -1,0 +1,11 @@
+[tools]
+python = "3.12"
+uv = "latest"
+
+[env]
+# Automatically manage and activate a .venv in the project root
+_.python.venv = { path = ".venv", create = true }
+
+[tasks]
+# Bootstraps the project environment in one command
+install = { description = "Install project dependencies", run = "uv pip install -r requirements.txt" }
