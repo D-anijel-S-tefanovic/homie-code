@@ -3,7 +3,7 @@
 # 1. CONFIGURATION
 # Using qwen2.5-coder for best-in-class coding performance
 MODEL="qwen2.5-coder:7b"
-LOG_FILE="code_review_$(date +%Y%m%d_%H%M%S).log"
+LOG_FILE="logs/code_review_$(date +%Y%m%d_%H%M%S).log"
 
 # Use a function for help/usage
 usage() {
