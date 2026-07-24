@@ -5,14 +5,14 @@ Homie-Code transforms your JetBrains IDE and Terminal into a powerful, local-fir
 ## Why Homie-Code?
 
 * **Total Data Sovereignty:** Your code never leaves your machine. No telemetry, no cloud APIs, and no third-party data tracking.
-* **Zero Vendor Costs:** Built entirely on open-source technology. No subscription fees, no token costs—just your local hardware.
+* **Zero Vendor Costs:** Built entirely on open-source technology. No subscription fees, no token costs - just your local hardware.
 * **Coding-Optimized Performance:** Specifically architected for Apple Silicon (M2). We leverage local-first LLMs optimized for high-speed coding tasks, ensuring low latency without the "corporate bloat."
 
 ## How it Works
 
 * **The Engine:** Ollama acts as your local, privacy-isolated inference server.
-* **The Agent:** Aider acts as the autonomous "Senior Engineer" in your terminal, handling git-aware code edits and design patterns refactoring.
-* **The IDE:** Use your favorite JetBrains IDE (IntelliJ, PyCharm, etc.) with Aider running in the Terminal tab—no plugins or proprietary middleware required.
+* **The Agent:** Aider acts as the autonomous "Intermediate Engineer" in your terminal, handling git-aware code edits and design patterns refactoring.
+* **The IDE:** Use your favorite JetBrains IDE (IntelliJ, PyCharm, etc.) with Aider running in the Terminal tab-no plugins or proprietary middleware required.
 
 ---
 
