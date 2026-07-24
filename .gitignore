@@ -1,20 +1,20 @@
-# Python environment
+# Python & Virtual Environments
 .venv/
 venv/
 __pycache__/
 *.pyc
 
-# Local overrides
+# Local Configs & Secrets
 .mise.local.toml
 .env.local
 .secrets/
 
-# IDE & OS
+# IDE & System
 .DS_Store
 .idea/
 .vscode/
 
-# Tools & Junk
+# Tools & Logs
 .aider*
 .ollama/
 *.log
